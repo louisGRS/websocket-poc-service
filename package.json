@@ -1,0 +1,16 @@
+{
+  "name": "websocket-poc-service",
+  "version": "1.0.0",
+  "description": "WebSocket POC with persistent bash shell",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["websocket", "socket.io", "bash"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "socket.io": "^4.7.2"
+  }
+}
